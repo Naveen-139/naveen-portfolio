@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Naveen — Video Editor &amp; Creative based in Bellary, Karnataka, India. Cinematic edits, smooth transitions, reels, and visual storytelling.">
+    <meta name="theme-color" content="#0b1523">
+    <title>NAVEEN — Video Editor &amp; Creative</title>
+
+    <!-- Google Fonts: Space Grotesk, Inter, Cormorant Garamond -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,600&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/CSS/n.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Custom Cursor (Fine-Pointer Desktop Only) -->
+    <div class="custom-cursor" id="customCursor" aria-hidden="true">
+        <span class="cursor-dot"></span>
+        <span class="cursor-ring">
+            <span class="cursor-label" id="cursorLabel"></span>
+        </span>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <a href="#home" class="logo" aria-label="Naveen Home">
+            NAVEEN<span>.</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+            <a href="#work" class="nav-link" data-section="work">Work</a>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </nav>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="navLinks"
+        >
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+        </button>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-backdrop" aria-hidden="true">
+                <div class="hero-glow hero-glow--primary" data-parallax="0.18"></div>
+                <div class="hero-glow hero-glow--secondary" data-parallax="-0.12"></div>
+                <div class="hero-grid-overlay"></div>
+            </div>
+
+            <div class="hero-inner">
+                <div class="hero-meta-top hero-stagger">
+                    <span class="eyebrow">VIDEO EDITOR &amp; CREATIVE</span>
+                    <span class="studio-tag">BELLARY, KARNATAKA, INDIA</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span class="line-wrap"><span class="line-inner">I create</span></span>
+                    <span class="line-wrap"><span class="line-inner"><em class="editorial-italic">visual stories.</em></span></span>
+                </h1>
+
+                <div class="hero-footer-row hero-stagger">
+                    <p class="hero-description">
+                        Crafting cinematic edits, rhythmic cuts, and atmospheric motion
+                        that transform raw footage into memorable visual experiences.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#work" class="btn-primary magnetic" data-magnetic>
+                            <span class="btn-text">Explore My Work</span>
+                            <span class="btn-arrow" aria-hidden="true">↘</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-bottom hero-stagger">
+                <span class="hero-specs">24 FPS &bull; CUT &amp; MOTION &bull; STORYTELLING</span>
+                <a href="#work" class="scroll-indicator" aria-label="Scroll to work section">
+                    <span>SCROLL TO EXPLORE</span>
+                    <span class="scroll-line" aria-hidden="true"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Editorial Statement -->
+        <section class="statement" aria-label="Creative philosophy">
+            <div class="container">
+                <p class="section-label reveal-item">01 / PHILOSOPHY</p>
+                <h2 class="statement-heading reveal-item">
+                    Every frame has a purpose.
+                    Every cut tells a <em class="editorial-italic">story.</em>
+                </h2>
+            </div>
+        </section>
+
+        <!-- Work / Video Portfolio -->
+        <section class="work-section" id="work">
+            <div class="container">
+                <div class="section-heading reveal-item">
+                    <div>
+                        <p class="section-label">02 / SELECTED WORK</p>
+                        <h2>Featured <em class="editorial-italic">edits.</em></h2>
+                    </div>
+
+                    <p class="work-note">
+                        Curated projects showcasing pacing, seamless transitions,
+                        and visual storytelling.
+                    </p>
+                </div>
+
+                <div class="video-grid">
+
+                    <!-- VIDEO 01 -->
+                    <article class="video-card reveal-item" data-cursor="VIEW">
+                        <div class="video-container" data-orientation="landscape">
+                            <video
+                                class="portfolio-video"
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                aria-label="Informative Edit — Theyyam video preview"
+                            >
+                                <source src="/video1.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-hud">
+                                <span class="video-status">
+                                    <span class="status-dot" aria-hidden="true"></span>
+                                    <span class="status-text">PLAYING</span>
+                                </span>
+                                <button class="mute-toggle" type="button" aria-label="Unmute Informative Edit">
+                                    SOUND OFF
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="video-details">
+                            <div class="video-title-group">
+                                <h3>Devotional Performance</h3>
+                                <p>Theyyam &mdash; God's Man</p>
+                            </div>
+                            <span class="project-number">01</span>
+                        </div>
+                    </article>
+
+                    <!-- VIDEO 02 -->
+                    <article class="video-card reveal-item" data-cursor="VIEW">
+                        <div class="video-container video-container--portrait" data-orientation="portrait">
+                            <video
+                                class="portfolio-video"
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                aria-label="Transitional Edit — College Event video preview"
+                            >
+                                <source src="/video2.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-hud">
+                                <span class="video-status">
+                                    <span class="status-dot" aria-hidden="true"></span>
+                                    <span class="status-text">PLAYING</span>
+                                </span>
+                                <button class="mute-toggle" type="button" aria-label="Unmute Transitional Edit">
+                                    SOUND OFF
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="video-details">
+                            <div class="video-title-group">
+                                <h3>Transitional Edit</h3>
+                                <p>College Event &mdash; FlashMob</p>
+                            </div>
+                            <span class="project-number">02</span>
+                        </div>
+                    </article>
+
+                    <!-- VIDEO 03 -->
+                    <article class="video-card reveal-item" data-cursor="VIEW">
+                        <div class="video-container" data-orientation="landscape">
+                            <video
+                                class="portfolio-video"
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                aria-label="Social Media Reel — Travel video preview"
+                            >
+                                <source src="/video3.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-hud">
+                                <span class="video-status">
+                                    <span class="status-dot" aria-hidden="true"></span>
+                                    <span class="status-text">PLAYING</span>
+                                </span>
+                                <button class="mute-toggle" type="button" aria-label="Unmute Social Media Reel">
+                                    SOUND OFF
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="video-details">
+                            <div class="video-title-group">
+                                <h3>Social Media Reel</h3>
+                                <p>Travel &mdash; Transition Sequence</p>
+                            </div>
+                            <span class="project-number">03</span>
+                        </div>
+                    </article>
+
+                    <!-- VIDEO 04 -->
+                    <article class="video-card reveal-item" data-cursor="VIEW">
+                        <div class="video-container" data-orientation="landscape">
+                            <video
+                                class="portfolio-video"
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                aria-label="Devotional Video — Melukote Mysuru video preview"
+                            >
+                                <source src="/video4.mp4" type="video/mp4">
+                            </video>
+                            <div class="video-hud">
+                                <span class="video-status">
+                                    <span class="status-dot" aria-hidden="true"></span>
+                                    <span class="status-text">PLAYING</span>
+                                </span>
+                                <button class="mute-toggle" type="button" aria-label="Unmute Devotional Video">
+                                    SOUND OFF
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="video-details">
+                            <div class="video-title-group">
+                                <h3>The Scared Celebration</h3>
+                                <p>Melukote (Mysuru)</p>
+                            </div>
+                            <span class="project-number">04</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="container">
+                <p class="section-label reveal-item">03 / ABOUT</p>
+
+                <div class="about-grid">
+                    <div class="about-lead reveal-item">
+                        <h2>
+                            Cutting rhythm,
+                            motion &amp; <em class="editorial-italic">emotion.</em>
+                        </h2>
+
+                        <div class="about-location-badge">
+                            <span class="badge-dot" aria-hidden="true"></span>
+                            <span>Based in Bellary, Karnataka, India</span>
+                        </div>
+                    </div>
+
+                    <div class="about-body reveal-item">
+                        <p>
+                            Hey, I'm Naveen — a passionate video editor and videographer based in Bellary, Karnataka, India.
+                        </p>
+                        <p>
+                            I'm proficient in CapCut and specialize in fast-paced edits, sharp cuts, smooth transitions, engaging reels and creative storytelling.
+                        </p>
+                        <p>
+                            Currently expanding my skills in Adobe Premiere Pro and After Effects, constantly learning new techniques and exploring creative possibilities.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="skills-block reveal-item">
+                    <p class="skills-label">CRAFT &amp; TOOLKIT</p>
+                    <ul class="skills-list" aria-label="Video editing skills">
+                        <li class="skill-tag">CapCut</li>
+                        <li class="skill-tag">Fast-Paced Editing</li>
+                        <li class="skill-tag">Creative Transitions</li>
+                        <li class="skill-tag">Color Grading</li>
+                        <li class="skill-tag">Adobe Premiere Pro</li>
+                        <li class="skill-tag">After Effects</li>
+                        <li class="skill-tag">Reels &amp; Shorts</li>
+                        <li class="skill-tag">Visual Storytelling</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Editorial Typographic Band -->
+        <section class="marquee-band" aria-hidden="true">
+            <div class="marquee-track" data-parallax="0.08">
+                <span>THINK.</span>
+                <span class="marquee-italic">CUT.</span>
+                <span>CREATE.</span>
+                <span class="marquee-italic">STORYTELL.</span>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="contact-glow" aria-hidden="true" data-parallax="-0.1"></div>
+            <div class="container">
+                <p class="section-label reveal-item">04 / COLLABORATE</p>
+
+                <h2 class="contact-heading reveal-item">
+                    Let's create something
+                    <em class="editorial-italic">extraordinary.</em>
+                </h2>
+
+                <p class="contact-subcopy reveal-item">
+                    Available for freelance editing, social media reels, event films, and creative collaborations.
+                </p>
+
+                <div class="contact-cta-row reveal-item">
+                    <a href="mailto:nnavi7060@gmail.com" class="btn-primary btn-primary--large magnetic" data-magnetic>
+                        <span class="btn-text">Start a Conversation</span>
+                        <span class="btn-arrow" aria-hidden="true">↗</span>
+                    </a>
+
+                    <button
+                        type="button"
+                        class="btn-secondary"
+                        id="copyEmailBtn"
+                        data-email="nnavi7060@gmail.com"
+                        aria-label="Copy email address nnavi7060@gmail.com"
+                    >
+                        <span class="copy-email-text">nnavi7060@gmail.com</span>
+                        <span class="copy-badge" id="copyBadge">COPY</span>
+                    </button>
+                </div>
+
+                <div class="contact-links reveal-item">
+                    <a
+                        href="https://www.instagram.com/naveeen.12/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="social-card"
+                    >
+                        <span class="social-platform">INSTAGRAM</span>
+                        <span class="social-handle">@naveeen.12 <span aria-hidden="true">↗</span></span>
+                    </a>
+
+                    <a
+                        href="mailto:nnavi7060@gmail.com"
+                        class="social-card"
+                    >
+                        <span class="social-platform">DIRECT EMAIL</span>
+                        <span class="social-handle">nnavi7060@gmail.com <span aria-hidden="true">↗</span></span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <a href="#home" class="logo">NAVEEN<span>.</span></a>
+            <p class="footer-copy">&copy; 2026 NAVEEN. BELLARY, INDIA.</p>
+            <a href="#home" class="back-to-top">BACK TO TOP <span aria-hidden="true">↑</span></a>
+        </div>
+    </footer>
+
+    <!-- GSAP + ScrollTrigger (Lightweight CDN with graceful fallback in n.js) -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="/JS/n.js" defer></script>
+</body>
+</html>
